@@ -46,7 +46,7 @@ model_manager:
   reapply_noise_if_fixed_ROI: true # if we fixed the ROI, we reapply the noise to make sure the x_0_hat etc. lies on the manifold..!
 
 wandb:
-  login_key: "7d48a2a99ede76f23c6fa625c03221699bf86b5f"
+  login_key: ""
   mode: "online" # options are "disabled" or "online"
   project: "nmr_guided_alphafold"
 
