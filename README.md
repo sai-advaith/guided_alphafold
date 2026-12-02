@@ -605,7 +605,10 @@ The software is provided for **non-commercial research and educational use only*
 This repository includes or builds on third-party code that keeps its own license and is not covered by the licence above:
 
 - [Protenix](https://github.com/bytedance/Protenix): Apache License 2.0
-- [OpenFold](https://github.com/aqlaboratory/openfold): Apache
+- [OpenFold](https://github.com/aqlaboratory/openfold): Apache License 2.0
+- [AlphaFold2](https://github.com/google-deepmind/alphafold): Apache License 2.0 (installed separately, used for AMBER relaxation)
+
+Model weights and other external tools (Phenix, CCP4, END RAPID) are subject to their own terms.
 
 ## Contact
 
