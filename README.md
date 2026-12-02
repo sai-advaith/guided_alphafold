@@ -606,6 +606,8 @@ This repository includes or builds on third-party code that keeps its own licens
 
 - [Protenix](https://github.com/bytedance/Protenix): Apache License 2.0
 - [OpenFold](https://github.com/aqlaboratory/openfold): Apache License 2.0
+- [Hydride](https://github.com/biotite-dev/hydride): BSD 3-Clause License (hydrogen placement in `src/utils/hydrogen_addition.py`, with the `fragments.pickle` and `names.pickle` data files)
+- [qFit](https://github.com/ExcitedStates/qfit-3.0): MIT License (electron density calculation in `src/utils/density_guidance/`)
 - [AlphaFold2](https://github.com/google-deepmind/alphafold): Apache License 2.0 (installed separately, used for AMBER relaxation)
 
 Model weights and other external tools (Phenix, CCP4, END RAPID) are subject to their own terms.
