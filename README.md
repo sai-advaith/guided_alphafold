@@ -594,7 +594,18 @@ Please cite the following papers if you use this software:
 ```
 ## License
 
-Soon.
+This software is licensed under the **ETH Non-Commercial No-Distribution Licence**. See [LICENSE](LICENSE) for the full terms.
+
+© 2026 ETH Zurich. Created by Advaith Maddipatla, Nadav Bojan Sellam, Meital Bojan, Volodymyr Masalitin, Sanketh Vedula, Paul Schanda, Ailie Marx, Alexander M. Bronstein.
+
+The software is provided for **non-commercial research and educational use only**. It may not be redistributed to third parties or used in hosted or cloud services. For commercial use or other rights, contact ETH transfer at transfer@ethz.ch.
+
+### Third-party components
+
+This repository includes or builds on third-party code that keeps its own license and is not covered by the licence above:
+
+- [Protenix](https://github.com/bytedance/Protenix): Apache License 2.0
+- [OpenFold](https://github.com/aqlaboratory/openfold): Apache
 
 ## Contact
 
